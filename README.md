@@ -14,8 +14,8 @@
 - **Frameworks** : Django, Django Rest, Django Channel
 - **Tools and Environment** : Docker, Kubernetes, Vagrant, Oracle VirtualBox, Linux
 ## 👩‍🎓 Education
-- Student at **42PARIS**
-- Currently looking for an **Internship** or **Apprenticeship** for April 2026 or September 2026
+- **42PARIS**
+- Looking for my next opportunity!
 
 ## 📫 Contact-me!
 - [Linkedin profile](https://www.linkedin.com/in/garance-lambey-1b6128188/)
