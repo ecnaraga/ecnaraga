@@ -10,7 +10,7 @@
 ![alt text](Docker.png)
 ![alt text](Kubernetes.png)
 ![alt text](Vagrant.png)
-- **Languages** : Python, C, C++, ASM, HTML, CSS, Javascript, Bash
+- **Languages** : Python, C, C++, Javascript, ASM, HTML, CSS, Bash
 - **Frameworks** : Django, Django Rest, Django Channel
 - **Data:** PostgreSQL, Pandas, Plotly, Leaflet
 - **DevOps:** Docker, Kubernetes (K3s, K3d), Argo CD, CI/CD, Git / GitLab / GitHub, Linux
